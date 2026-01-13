@@ -1,0 +1,122 @@
+/*.header {
+  background-color: rgb(173, 224, 255);
+  container-type: initial;
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}*/
+header {
+  background-color: rgb(173, 224, 255);
+  padding: 20px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  position: relative;
+}
+.header-selection {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.header-selection a {
+  background: linear-gradient(135deg, rgb(173, 224, 255), #1e8fffb4);
+  color: white;
+  padding: 14px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.25s ease;
+}
+.header-selection a:hover {
+  background: linear-gradient(135deg, rgb(173, 224, 255), #1e8fffb4);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+}
+.header section {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  background: linear-gradient(#ffffff, #e6ecff);
+  padding: 18px;
+}
+.header-selection.open {
+  display: flex;
+}
+img {
+  width: 250px;
+  height: 200px;
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.hamburger .bar {
+  width: 28px;
+  height: 3px;
+  background: #000;
+  border-radius: 2px;
+}
+/* --- HAMBURGER --- */
+.hamburger {
+  display: none; /* hidden on desktop */
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.hamburger .bar {
+  width: 28px;
+  height: 3px;
+  background: #000;
+  border-radius: 2px;
+}
+
+/* --- MOBILE --- */
+@media (max-width: 768px) {
+  .header-selection {
+    display: none; /* hide links */
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 100%;
+    right: 20px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  }
+
+  .hamburger {
+    display: flex; /* show hamburger */
+    margin-left: auto;
+  }
+
+  .header-selection.open {
+    display: flex; /* show menu when opened */
+  }
+}
+.logo {
+  width: 180px;
+  height: auto;
+}

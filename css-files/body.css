@@ -1,0 +1,15 @@
+.container {
+  background-image: url("https://blog.canadianloghomes.com/wp-content/uploads/2022/02/log-cabin-decorating-ideas.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 120px 80px;
+  color: white;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
+
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
